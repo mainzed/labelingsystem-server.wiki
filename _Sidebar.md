@@ -1,6 +1,6 @@
 # Menu
 * [[Home]]
-* [[API-Doc]]
+* [[API v1.0]]
 * [[RETCAT]]
     * [[retcat-query]]
 * [[server requirements and structure]]
