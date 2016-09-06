@@ -37,6 +37,15 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 - **[<code>GET</code> retcat/waybacklink](GET_retcat_waybacklink)**
 
+#### ReTCat items (search + info)
+
+##### Getty
+
+- **[<code>GET</code> retcat/query/getty/aat](GET_retcat_query_getty_aat)**
+- **[<code>GET</code> retcat/query/getty/tgn](GET_retcat_query_getty_tgn)**
+- **[<code>GET</code> retcat/query/getty/ulan](GET_retcat_query_getty_ulan)**
+- **[<code>GET</code> retcat/info/getty](GET_retcat_info_getty)**
+
 ### Search functions
 
 #### SPARQL
