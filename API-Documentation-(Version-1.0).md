@@ -20,6 +20,11 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 ## Endpoints
 
+#### Reference Thesauri Catalog (ReTCat) Functions
+
+- **[<code>GET</code> retcat](retcat/GET_retcat)**
+- **[<code>GET</code> retcat/:id](retcat/GET_retcat_id)**
+
 #### Vocabulary Resources
 
 - **[<code>GET</code> photos](https://github.com/500px/api-documentation/blob/master/endpoints/photo/GET_photos.md)**
