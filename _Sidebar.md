@@ -3,5 +3,5 @@
 * [[API-Doc]]
 * [[RETCAT]]
     * [[retcat-query]]
-* [[Technology]]
+* [[server requirements and structure]]
 * [[Relations]]
