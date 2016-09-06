@@ -37,6 +37,25 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 - **[<code>GET</code> retcat/waybacklink](GET_retcat_waybacklink)**
 
+## Search functions
+
+#### SPARQL
+
+- **[<code>GET</code> sparql](GET_sparql)**
+- **[<code>POST</code> sparql](POST_sparql)**
+
+#### full-text search
+
+- **[<code>GET</code> search](GET_search)**
+
+#### autocomplete
+
+- **[<code>GET</code> autocomplete/label](GET_autocomplete_label)**
+- **[<code>GET</code> autocomplete/label/creator/:id](GET_autocomplete_label_creator_id)**
+- **[<code>GET</code> autocomplete/label/vocabulary/:id](GET_autocomplete_label_vocabulary_id)**
+- **[<code>GET</code> autocomplete/agent](GET_autocomplete_agent)**
+- **[<code>GET</code> autocomplete/vocabulary](GET_autocomplete_vocabulary)**
+
 ### Authentication
 
 - **[<code>POST</code> auth/login](POST_auth_login)**
