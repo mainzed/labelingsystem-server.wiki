@@ -1,1 +1,1 @@
-![](wiki/relation_labels.png)
+![](relation_labels.png)
