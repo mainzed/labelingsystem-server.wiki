@@ -17,7 +17,33 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 ### Vocabulary resources
 
+- **[<code>GET</code> vocabs](GET_vocabs)**
+- **[<code>GET</code> vocabs/:id](GET_vocabs_id)**
+- **[<code>GET</code> vocabs/:id.json](GET_vocabs_id_json)**
+- **[<code>GET</code> vocabs/:id.xml](GET_vocabs_id_xml)**
+- **[<code>GET</code> vocabs/:id.rdf](GET_vocabs_id_rdf)**
+- **[<code>GET</code> vocabs/:id.ttl](GET_vocabs_id_ttl)**
+- **[<code>GET</code> vocabs/:id.n3](GET_vocabs_id_n3)**
+- **[<code>GET</code> vocabs/:id.jsonrdf](GET_vocabs_id_jsonrdf)**
+- **[<code>GET</code> vocabs/:id.jsonld](GET_vocabs_id_jsonld)**
+- **[<code>POST</code> vocabs](POST_vocabs)**
+- **[<code>PUT</code> vocabs/:id](PUT_vocabs_id)**
+- **[<code>DELETE</code> vocabs/:id](DELETE_vocabs_id)**
+
 ### Label resources
+
+- **[<code>GET</code> labels](GET_labels)**
+- **[<code>GET</code> labels/:id](GET_labels_id)**
+- **[<code>GET</code> labels/:id.json](GET_labels_id_json)**
+- **[<code>GET</code> labels/:id.xml](GET_labels_id_xml)**
+- **[<code>GET</code> labels/:id.rdf](GET_labels_id_rdf)**
+- **[<code>GET</code> labels/:id.ttl](GET_labels_id_ttl)**
+- **[<code>GET</code> labels/:id.n3](GET_labels_id_n3)**
+- **[<code>GET</code> labels/:id.jsonrdf](GET_labels_id_jsonrdf)**
+- **[<code>GET</code> labels/:id.jsonld](GET_labels_id_jsonld)**
+- **[<code>POST</code> labels](POST_labels)**
+- **[<code>PUT</code> labels/:id](PUT_labels_id)**
+- **[<code>DELETE</code> labels/:id](DELETE_labels_id)**
 
 ### Agent resources
 
