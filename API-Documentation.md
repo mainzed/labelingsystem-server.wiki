@@ -15,7 +15,9 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
     {host}/api/v1/
 
-#### Reference Thesauri Catalog (ReTCat) Functions
+### Reference-Thesauri-Catalog (ReTCat) functions
+
+#### General ReTCat functions
 
 - **[<code>GET</code> retcat](retcat/GET_retcat)**
 - **[<code>GET</code> retcat/:id](retcat/GET_retcat_id)**
@@ -24,6 +26,16 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 - **[<code>PUT</code> retcat/vocabulary/:id](retcat/PUT_retcat_vocabulary_id)**
 - **[<code>GET</code> retcat/info/qualities](retcat/GET_retcat_info_qualities)**
 - **[<code>GET</code> retcat/info/groups](retcat/GET_retcat_info_groups)**
+
+#### ReTCat detail information functions
+
+- **[<code>GET</code> retcat/resourcequery](retcat/GET_retcat_resourcequery)**
+- **[<code>GET</code> retcat/resourceinfo](retcat/GET_retcat_resourceinfo)**
+- **[<code>GET</code> retcat/resourcewayback](retcat/GET_retcat_resourcewayback)**
+
+#### Wayback-Machine functions
+
+- **[<code>GET</code> retcat/waybacklink](retcat/GET_retcat_waybacklink)**
 
 #### Vocabulary Resources
 
