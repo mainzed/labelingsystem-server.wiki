@@ -9,17 +9,6 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 ***
 
-## Checklist
-* ...
-
-***
-
-## Changelog
-
-* ...
-
-***
-
 ## Endpoints
 
 ### api path
@@ -64,6 +53,19 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 - **[<code>POST</code> oauth/request_token](https://github.com/500px/api-documentation/blob/master/authentication/POST_oauth_requesttoken.md)**
 - **[<code>POST</code> oauth/authorize](https://github.com/500px/api-documentation/blob/master/authentication/POST_oauth_authorize.md)**
 - **[<code>POST</code> oauth/access_token](https://github.com/500px/api-documentation/blob/master/authentication/POST_oauth_accesstoken.md)**
+
+***
+
+## Checklist
+* ...
+
+***
+
+## Changelog
+
+* ...
+
+***
 
 ## FAQ
 
