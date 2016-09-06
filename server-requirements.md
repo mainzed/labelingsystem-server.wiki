@@ -31,6 +31,6 @@
 * /[tomcat]/webapps/rdf4j-workbench.war (optional)
 * /[tomcat]/webapps/workbench
 
-* /[..]/db/database.sqlite
+* /[..]/db/ls.sqlite
 * /[tomcat]/webapps/share/
 * /[tomcat]/webapps/dump/
