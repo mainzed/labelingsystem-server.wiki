@@ -19,6 +19,11 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 - **[<code>GET</code> retcat](retcat/GET_retcat)**
 - **[<code>GET</code> retcat/:id](retcat/GET_retcat_id)**
+- **[<code>GET</code> retcat/vocabulary/:id](retcat/GET_retcat_vocabulary_id)**
+- **[<code>POST</code> retcat/vocabulary/:id](retcat/POST_retcat_vocabulary_id)**
+- **[<code>PUT</code> retcat/vocabulary/:id](retcat/PUT_retcat_vocabulary_id)**
+- **[<code>GET</code> retcat/info/qualities](retcat/GET_retcat_info_qualities)**
+- **[<code>GET</code> retcat/info/groups](retcat/GET_retcat_info_groups)**
 
 #### Vocabulary Resources
 
