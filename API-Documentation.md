@@ -19,33 +19,49 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 #### General ReTCat functions
 
-- **[<code>GET</code> retcat](retcat/GET_retcat)**
-- **[<code>GET</code> retcat/:id](retcat/GET_retcat_id)**
-- **[<code>GET</code> retcat/vocabulary/:id](retcat/GET_retcat_vocabulary_id)**
-- **[<code>POST</code> retcat/vocabulary/:id](retcat/POST_retcat_vocabulary_id)**
-- **[<code>PUT</code> retcat/vocabulary/:id](retcat/PUT_retcat_vocabulary_id)**
-- **[<code>GET</code> retcat/info/qualities](retcat/GET_retcat_info_qualities)**
-- **[<code>GET</code> retcat/info/groups](retcat/GET_retcat_info_groups)**
+- **[<code>GET</code> retcat](GET_retcat)**
+- **[<code>GET</code> retcat/:id](GET_retcat_id)**
+- **[<code>GET</code> retcat/vocabulary/:id](GET_retcat_vocabulary_id)**
+- **[<code>POST</code> retcat/vocabulary/:id](POST_retcat_vocabulary_id)**
+- **[<code>PUT</code> retcat/vocabulary/:id](PUT_retcat_vocabulary_id)**
+- **[<code>GET</code> retcat/info/qualities](GET_retcat_info_qualities)**
+- **[<code>GET</code> retcat/info/groups](GET_retcat_info_groups)**
 
 #### ReTCat detail information functions
 
-- **[<code>GET</code> retcat/resourcequery](retcat/GET_retcat_resourcequery)**
-- **[<code>GET</code> retcat/resourceinfo](retcat/GET_retcat_resourceinfo)**
-- **[<code>GET</code> retcat/resourcewayback](retcat/GET_retcat_resourcewayback)**
+- **[<code>GET</code> retcat/resourcequery](GET_retcat_resourcequery)**
+- **[<code>GET</code> retcat/resourceinfo](GET_retcat_resourceinfo)**
+- **[<code>GET</code> retcat/resourcewayback](GET_retcat_resourcewayback)**
 
 #### Wayback-Machine functions
 
-- **[<code>GET</code> retcat/waybacklink](retcat/GET_retcat_waybacklink)**
+- **[<code>GET</code> retcat/waybacklink](GET_retcat_waybacklink)**
 
 ### Authentication
 
-- **[<code>GET</code> auth/login](retcat/POST_auth_login)**
-- **[<code>GET</code> auth/status](retcat/POST_auth_status)**
-- **[<code>GET</code> auth/logout](retcat/POST_auth_logout)**
-- **[<code>GET</code> auth/newuser](retcat/POST_auth_newuser)**
-- **[<code>GET</code> auth/deactivate](retcat/POST_auth_deactivate)**
-- **[<code>GET</code> auth/activate](retcat/POST_auth_activate)**
-- **[<code>GET</code> auth/hash](retcat/POST_auth_hash)**
+- **[<code>POST</code> auth/login](POST_auth_login)**
+- **[<code>POST</code> auth/status](POST_auth_status)**
+- **[<code>POST</code> auth/logout](POST_auth_logout)**
+- **[<code>POST</code> auth/newuser](POST_auth_newuser)**
+- **[<code>POST</code> auth/deactivate](POST_auth_deactivate)**
+- **[<code>POST</code> auth/activate](POST_auth_activate)**
+- **[<code>POST</code> auth/hash](POST_auth_hash)**
+
+### System functions
+
+#### information
+
+- **[<code>GET</code> info](GET_info)**
+
+#### dump
+
+- **[<code>GET</code> dump](GET_dump)**
+- **[<code>GET</code> dump/repository/id](GET_dump_repository_id)**
+
+#### CSV upload
+
+- **[<code>POST</code> importcsv/mode/start/creator/:creator/validator/:validator](POST_importcsv)**
+- **[<code>GET</code> importcsv/mode/:mode](GET_importcsv)**
 
 ***
 
@@ -55,10 +71,10 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
     {host}/item/
 
-- **[<code>GET</code> vocabulary/:id](retcat/GET_item_vocabulary_id)**
-- **[<code>GET</code> label/:id](retcat/GET_item_label_id)**
-- **[<code>GET</code> agent/:id](retcat/GET_item_agent_id)**
-- **[<code>GET</code> revision/:id](retcat/GET_item_revision_id)**
+- **[<code>GET</code> vocabulary/:id](GET_item_vocabulary_id)**
+- **[<code>GET</code> label/:id](GET_item_label_id)**
+- **[<code>GET</code> agent/:id](GET_item_agent_id)**
+- **[<code>GET</code> revision/:id](GET_item_revision_id)**
 
 
 ***
