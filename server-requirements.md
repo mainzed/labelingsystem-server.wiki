@@ -4,6 +4,8 @@
 
 * Java 8
 * Tomcat
+* RDF4J 2.0
+* labeling system api / item / workbench
 
 ## recommended
 
