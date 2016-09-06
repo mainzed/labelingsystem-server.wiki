@@ -11,7 +11,7 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 ## Endpoints
 
-### api path
+### API path
 
     {host}/api/v1/
 
@@ -37,7 +37,7 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 - **[<code>GET</code> retcat/waybacklink](retcat/GET_retcat_waybacklink)**
 
-## Authentication
+### Authentication
 
 - **[<code>GET</code> auth/login](retcat/POST_auth_login)**
 - **[<code>GET</code> auth/status](retcat/POST_auth_status)**
