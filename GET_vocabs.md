@@ -1,3 +1,5 @@
+https://github.com/500px/api-documentation/blob/master/endpoints/photo/GET_photos_search.md
+
 # Photo Resources
 
     GET example/:id
