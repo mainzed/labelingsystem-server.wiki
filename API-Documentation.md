@@ -15,6 +15,25 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
     {host}/api/v1/
 
+### Vocabulary resources
+
+### Label resources
+
+### Agent resources
+
+### Revision resources
+
+- **[<code>GET</code> revisions](GET_revisions)**
+- **[<code>GET</code> revisions/:id](GET_revisions_id)**
+- **[<code>GET</code> revisions/:id.json](GET_revisions_id_json)**
+- **[<code>GET</code> revisions/:id.xml](GET_revisions_id_xml)**
+- **[<code>GET</code> revisions/:id.rdf](GET_revisions_id_rdf)**
+- **[<code>GET</code> revisions/:id.ttl](GET_revisions_id_ttl)**
+- **[<code>GET</code> revisions/:id.n3](GET_revisions_id_n3)**
+- **[<code>GET</code> revisions/:id.jsonrdf](GET_revisions_id_jsonrdf)**
+- **[<code>GET</code> revisions/:id.jsonld](GET_revisions_id_jsonld)**
+- **[<code>DELETE</code> revisions/:id](DELETE_revisions_id)**
+
 ### Reference-Thesauri-Catalog (ReTCat) functions
 
 #### General ReTCat functions
