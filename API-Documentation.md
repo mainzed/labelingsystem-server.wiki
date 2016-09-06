@@ -21,6 +21,19 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 ### Agent resources
 
+- **[<code>GET</code> agents](GET_agents)**
+- **[<code>GET</code> agents/:id](GET_agents_id)**
+- **[<code>GET</code> agents/:id.json](GET_agents_id_json)**
+- **[<code>GET</code> agents/:id.xml](GET_agents_id_xml)**
+- **[<code>GET</code> agents/:id.rdf](GET_agents_id_rdf)**
+- **[<code>GET</code> agents/:id.ttl](GET_agents_id_ttl)**
+- **[<code>GET</code> agents/:id.n3](GET_agents_id_n3)**
+- **[<code>GET</code> agents/:id.jsonrdf](GET_agents_id_jsonrdf)**
+- **[<code>GET</code> agents/:id.jsonld](GET_agents_id_jsonld)**
+- **[<code>POST</code> agents](POST_agents)**
+- **[<code>PUT</code> agents/:id](PUT_agents_id)**
+- **[<code>DELETE</code> agents/:id](DELETE_agents_id)**
+
 ### Revision resources
 
 - **[<code>GET</code> revisions](GET_revisions)**
