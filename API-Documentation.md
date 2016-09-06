@@ -1,3 +1,5 @@
+# Version 1.0
+
 The Labeling System API provides programmatic access to the Labeling System functionality and content.
 Version 1 of the API is limited to the essentials of the workbench (Version ??) functionality.
 
@@ -19,6 +21,10 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 ***
 
 ## Endpoints
+
+### api path
+
+    {host}/api/v1/
 
 #### Reference Thesauri Catalog (ReTCat) Functions
 
