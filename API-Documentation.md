@@ -17,7 +17,7 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 ### Index of Contents
 
-* [Vocabulary resources](#Vocabulary resources)
+* [Vocabulary resources](#Vocabulary-resources)
 
 ### Vocabulary resources
 
