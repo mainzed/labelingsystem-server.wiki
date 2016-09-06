@@ -37,7 +37,7 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 - **[<code>GET</code> retcat/waybacklink](GET_retcat_waybacklink)**
 
-## Search functions
+### Search functions
 
 #### SPARQL
 
