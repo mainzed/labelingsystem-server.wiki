@@ -17,7 +17,14 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 ### Index of Contents
 
-* [Vocabulary resources](#Vocabulary-resources)
+* [Vocabulary resources](#vocabulary-resources)
+* [Label resources](#label-resources)
+* [Agent resources](#agent-resources)
+* [Revision resources](#revision-resources)
+* [Reference-Thesauri-Catalog (ReTCat) functions](#reference-thesauri-catalog-retcat-functions)
+* [Search functions](#search-functions)
+* [Authentication functions](#authentication)
+* [System functions](#system-functions)
 
 ### Vocabulary resources
 
