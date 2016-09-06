@@ -15,6 +15,10 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
     {host}/api/v1/
 
+### Index of Contents
+
+* [Vocabulary resources](#Vocabulary resources)
+
 ### Vocabulary resources
 
 - **[<code>GET</code> vocabs](GET_vocabs)**
