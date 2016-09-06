@@ -1,1 +1,1 @@
-![](relation_labels.png)
+![](img/relation_labels.png)
