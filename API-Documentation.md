@@ -49,6 +49,20 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 ***
 
+## Items
+
+### Item path
+
+    {host}/item/
+
+- **[<code>GET</code> vocabulary/:id](retcat/GET_item_vocabulary_id)**
+- **[<code>GET</code> label/:id](retcat/GET_item_label_id)**
+- **[<code>GET</code> agent/:id](retcat/GET_item_agent_id)**
+- **[<code>GET</code> revision/:id](retcat/GET_item_revision_id)**
+
+
+***
+
 ## Checklist
 * ...
 
