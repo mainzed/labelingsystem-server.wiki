@@ -26,6 +26,7 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 - **[<code>GET</code> vocabs/:id.n3](GET_vocabs_id_n3)**
 - **[<code>GET</code> vocabs/:id.jsonrdf](GET_vocabs_id_jsonrdf)**
 - **[<code>GET</code> vocabs/:id.jsonld](GET_vocabs_id_jsonld)**
+- **[<code>GET</code> vocabs/:id.skos](GET_vocabs_id_skos)**
 - **[<code>POST</code> vocabs](POST_vocabs)**
 - **[<code>PUT</code> vocabs/:id](PUT_vocabs_id)**
 - **[<code>DELETE</code> vocabs/:id](DELETE_vocabs_id)**
