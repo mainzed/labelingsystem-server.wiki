@@ -1,5 +1,3 @@
-# API Documentation (Version 1.0)
-
 The Labeling System API provides programmatic access to the Labeling System functionality and content.
 Version 1 of the API is limited to the essentials of the workbench (Version ??) functionality.
 
