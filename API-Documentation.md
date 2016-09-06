@@ -39,12 +39,60 @@ Currently, return format for all endpoints is [JSON](http://json.org/ "JSON").
 
 #### ReTCat items (search + info)
 
+##### Labeling System
+
+- **[<code>GET</code> retcat/query/labelingsystem](GET_retcat_query_labelingsystem)**
+- **[<code>GET</code> retcat/query/labelingsystem/:vocabid](GET_retcat_query_labelingsystem_vocabid)**
+- **[<code>GET</code> retcat/info/labelingsystem](GET_retcat_info_labelingsystem)**
+
 ##### Getty
 
 - **[<code>GET</code> retcat/query/getty/aat](GET_retcat_query_getty_aat)**
 - **[<code>GET</code> retcat/query/getty/tgn](GET_retcat_query_getty_tgn)**
 - **[<code>GET</code> retcat/query/getty/ulan](GET_retcat_query_getty_ulan)**
 - **[<code>GET</code> retcat/info/getty](GET_retcat_info_getty)**
+
+##### Heritage Data
+
+- **[<code>GET</code> retcat/query/heritagedata/historicengland](GET_retcat_query_heritagedata_historicengland)**
+- **[<code>GET</code> retcat/query/heritagedata/rcahms](GET_retcat_query_heritagedata_rcahms)**
+- **[<code>GET</code> retcat/query/heritagedata/rcahmw](GET_retcat_query_heritagedata_rcahmw)**
+- **[<code>GET</code> retcat/info/heritagedata](GET_retcat_info_heritagedata)**
+
+##### ChronOntology
+
+- **[<code>GET</code> retcat/query/chronontology](GET_retcat_query_chronontology)**
+- **[<code>GET</code> retcat/info/chronontology](GET_retcat_info_chronontology)**
+
+##### Pleiades Places
+
+- **[<code>GET</code> retcat/query/pelagiospleiadesplaces](GET_retcat_query_pelagiospleiadesplaces)**
+- **[<code>GET</code> retcat/info/pelagiospleiadesplaces](GET_retcat_info_pelagiospleiadesplaces)**
+
+##### SKOSMOS
+
+- **[<code>GET</code> retcat/query/skosmos/finto](GET_retcat_query_skosmos_finto)**
+- **[<code>GET</code> retcat/info/skosmos/finto](GET_retcat_info_skosmos_finto)**
+- **[<code>GET</code> retcat/query/skosmos/finto](GET_retcat_query_skosmos_fao)**
+- **[<code>GET</code> retcat/info/skosmos/fao](GET_retcat_info_skosmos_fao)**
+- **[<code>GET</code> retcat/query/skosmos/finto](GET_retcat_query_skosmos_unesco)**
+- **[<code>GET</code> retcat/info/skosmos/unesco](GET_retcat_info_skosmos_unesco)**
+
+##### DBpedia
+
+- **[<code>GET</code> retcat/query/dbpedia](GET_retcat_query_dbpedia)**
+- **[<code>GET</code> retcat/info/dbpedia](GET_retcat_info_dbpedia)**
+
+##### GeoNames
+
+- **[<code>GET</code> retcat/query/geonames](GET_retcat_query_geonames)**
+- **[<code>GET</code> retcat/info/geonames](GET_retcat_info_geonames)**
+
+##### HTML resource
+
+- **[<code>GET</code> retcat/query/html](GET_retcat_query_html)**
+- **[<code>GET</code> retcat/info/html](GET_retcat_info_html)**
+
 
 ### Search functions
 
