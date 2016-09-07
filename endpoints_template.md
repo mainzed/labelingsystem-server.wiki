@@ -8,7 +8,7 @@
 
 ## Parameters
 
-- **param** — param desc.
+- **param** _(required or optional)_ — param desc.
 
 ***
 
