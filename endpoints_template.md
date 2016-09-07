@@ -6,19 +6,31 @@
 
 ***
 
-## Requires authentication
+## Parameters
+
+- **param** — param desc.
 
 ***
 
-## Parameters
+## Request Headers
+
+***
+
+## Access Allow Origin
 
 ***
 
 ## Return format
 
+    application/json;charset=UTF-8
+
+## Response Headers
+
 ***
 
 ## Errors
+
+- **404 Not Found** — Photo with the specified ID does not exist.
 
 ***
 
@@ -27,13 +39,6 @@
 
     Code Example
 
-**Return**
+**Response**
 
     Code Example
-
-
-[photo stream]: https://github.com/500px/api-documentation/blob/master/basics/formats_and_terms.md#500px-photo-terms
-[OAuth]: https://github.com/500px/api-documentation/tree/master/authentication
-[full format]: https://github.com/500px/api-documentation/blob/master/basics/formats_and_terms.md#full-format
-[short format]: https://github.com/500px/api-documentation/blob/master/basics/formats_and_terms.md#short-format-1
-[category]: https://github.com/500px/api-documentation/blob/master/basics/formats_and_terms.md#categories
